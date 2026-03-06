@@ -4,10 +4,10 @@ declare module 'next-auth' {
   interface Session {
     user: {
       id: string
-      workspaceId: string
+      email: string
       name?: string | null
-      email?: string | null
       image?: string | null
+      workspaceId: string
     }
   }
 }
